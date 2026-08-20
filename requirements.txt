@@ -1,0 +1,36 @@
+# --- Core app ---
+streamlit>=1.40
+pydantic>=2.9
+pydantic-settings>=2.5
+python-dotenv>=1.0
+requests>=2.32
+
+# --- Document ingest ---
+# pypdfium2 ships the PDF renderer inside the wheel -> no Poppler install needed on Windows.
+pypdfium2>=4.30
+pillow>=10.4
+opencv-python-headless>=4.10
+numpy<2.0
+
+# --- Model download ---
+huggingface-hub>=0.26
+
+# --- Text / RTL ---
+# python-bidi is used ONLY for display in the UI. Stored text stays in logical order.
+python-bidi>=0.6
+regex>=2024.9
+
+# --- Metrics ---
+jiwer>=3.0
+rapidfuzz>=3.10
+pandas>=2.2
+
+# --- Tests + sample-document generation ---
+pytest>=8.3
+# Arabic contextual shaping, for scripts/make_sample_doc.py only. Rendering
+# concern — never used on stored text.
+arabic-reshaper>=3.0
+
+# --- Optional second engine (native Paddle). Install separately, see README:
+#   pip install paddlepaddle==3.3.1
+#   pip install -U "paddleocr[doc-parser]>=3.6.0"

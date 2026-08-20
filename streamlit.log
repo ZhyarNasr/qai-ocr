@@ -1,0 +1,62 @@
+﻿
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+python.exe : 2026-08-19 09:30:37.765 Uvicorn server started on :::8501
+At line:1 char:406
++ ... lyContinue; & .\.venv\Scripts\python.exe -m streamlit run app\Home.py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-08-19 09:3...rted on :::8501:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://10.10.0.66:8501
+  External URL: http://62.201.228.230:8501
+
+INFO: Could not find files for the given pattern(s).
+C:\Users\lenovo\OneDrive\Desktop\QAI OCR\.venv\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:712: 
+UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and 
+install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PP-DocLayoutV3', None, None)
+Model files already exist. Using cached files. To redownload, please delete the directory manually: 
+`C:\Users\lenovo\.paddlex\official_models\PP-DocLayoutV3`.
+Creating model: ('PaddleOCR-VL-1.6-0.9B', None, None)
+C:\Users\lenovo\OneDrive\Desktop\QAI OCR\.venv\Lib\site-packages\paddlex\inference\models\doc_vlm\predictor.py:545: 
+UserWarning: 'llama-cpp-server' does not support `min_pixels`.
+  warnings.warn(
+C:\Users\lenovo\OneDrive\Desktop\QAI OCR\.venv\Lib\site-packages\paddlex\inference\models\doc_vlm\predictor.py:558: 
+UserWarning: 'llama-cpp-server' does not support `max_pixels`.
+  warnings.warn(
+Creating model: ('PP-DocLayoutV3', None, None)
+Model files already exist. Using cached files. To redownload, please delete the directory manually: 
+`C:\Users\lenovo\.paddlex\official_models\PP-DocLayoutV3`.
+Creating model: ('PaddleOCR-VL-1.6-0.9B', None, None)
+C:\Users\lenovo\OneDrive\Desktop\QAI OCR\.venv\Lib\site-packages\paddlex\inference\models\doc_vlm\predictor.py:545: 
+UserWarning: 'llama-cpp-server' does not support `min_pixels`.
+  warnings.warn(
+C:\Users\lenovo\OneDrive\Desktop\QAI OCR\.venv\Lib\site-packages\paddlex\inference\models\doc_vlm\predictor.py:558: 
+UserWarning: 'llama-cpp-server' does not support `max_pixels`.
+  warnings.warn(
+Creating model: ('PP-DocLayoutV3', None, None)
+Model files already exist. Using cached files. To redownload, please delete the directory manually: 
+`C:\Users\lenovo\.paddlex\official_models\PP-DocLayoutV3`.
+Creating model: ('PaddleOCR-VL-1.6-0.9B', None, None)
+C:\Users\lenovo\OneDrive\Desktop\QAI OCR\.venv\Lib\site-packages\paddlex\inference\models\doc_vlm\predictor.py:545: 
+UserWarning: 'llama-cpp-server' does not support `min_pixels`.
+  warnings.warn(
+C:\Users\lenovo\OneDrive\Desktop\QAI OCR\.venv\Lib\site-packages\paddlex\inference\models\doc_vlm\predictor.py:558: 
+UserWarning: 'llama-cpp-server' does not support `max_pixels`.
+  warnings.warn(
+Creating model: ('PP-DocLayoutV3', None, None)
+Model files already exist. Using cached files. To redownload, please delete the directory manually: 
+`C:\Users\lenovo\.paddlex\official_models\PP-DocLayoutV3`.
+Creating model: ('PaddleOCR-VL-1.6-0.9B', None, None)
+C:\Users\lenovo\OneDrive\Desktop\QAI OCR\.venv\Lib\site-packages\paddlex\inference\models\doc_vlm\predictor.py:545: 
+UserWarning: 'llama-cpp-server' does not support `min_pixels`.
+  warnings.warn(
+C:\Users\lenovo\OneDrive\Desktop\QAI OCR\.venv\Lib\site-packages\paddlex\inference\models\doc_vlm\predictor.py:558: 
+UserWarning: 'llama-cpp-server' does not support `max_pixels`.
+  warnings.warn(
